@@ -69,7 +69,7 @@ philosophy: "turn business requirements into software that ships on time"
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=tanzibhossain&show_icons=true&hide_border=true&count_private=true&bg_color=0a0a0a&title_color=c8ff00&text_color=f5f4f0&icon_color=c8ff00" alt="stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanzibhossain&layout=compact&hide_border=true&langs_count=8&bg_color=0a0a0a&title_color=c8ff00&text_color=f5f4f0" alt="top langs" />
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=tanzibhossain&hide_border=true&background=0a0a0a&stroke=1a1a1a&ring=c8ff00&fire=c8ff00&currStreakLabel=c8ff00&sideLabels=f5f4f0&currStreakNum=f5f4f0&sideNums=f5f4f0&dates=888888" alt="streak" />
+<img height="170" src="https://streak-stats.demolab.com/?user=tanzibhossain&hide_border=true&background=0a0a0a&stroke=1a1a1a&ring=c8ff00&fire=c8ff00&currStreakLabel=c8ff00&sideLabels=f5f4f0&currStreakNum=f5f4f0&sideNums=f5f4f0&dates=888888" alt="streak" />
 
 <img width="100%" src="https://github-profile-trophy.vercel.app/?username=tanzibhossain&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=6" alt="trophies" />
 
@@ -79,4 +79,4 @@ philosophy: "turn business requirements into software that ships on time"
 
 <div align="center">
   <sub>💬 Open to senior engineering & technical delivery roles — let's talk.</sub>
-</div># tanzibhossain
+</div>
