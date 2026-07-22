@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1a1a1a&height=200&section=header&text=Md%20Tanzib%20Hossain&fontColor=0a0a0a&fontSize=48&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Technical%20Project%20Manager&descAlignY=60&descSize=18&descColor=f5f4f0" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Md%20Tanzib%20Hossain&fontColor=0a0a0a&fontSize=48&fontAlign=50&animation=fadeIn&desc=Senior%20Software%20Engineer%20%C2%B7%20Technical%20Project%20Manager&descSize=18&descAlignY=58&fontAlignY=38&reversal=true&textBg=false" alt="header" />
 
 <a href="https://tanzibhossain.com">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=0a0a0a&center=true&vCenter=true&width=650&lines=15%2B+years+shipping+software+on+time;20%2B+products+launched+%C2%B7+95%25+on-time+delivery;Agile+delivery+%7C+Cloud+%7C+API+design" alt="typing" />
