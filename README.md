@@ -2,17 +2,17 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1a1a1a&height=200&section=header&text=Md%20Tanzib%20Hossain&fontColor=c8ff00&fontSize=48&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Technical%20Project%20Manager&descAlignY=60&descSize=18&descColor=f5f4f0" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:1a1a1a&height=200&section=header&text=Md%20Tanzib%20Hossain&fontColor=0a0a0a&fontSize=48&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Technical%20Project%20Manager&descAlignY=60&descSize=18&descColor=f5f4f0" alt="header" />
 
 <a href="https://tanzibhossain.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=C8FF00&center=true&vCenter=true&width=650&lines=15%2B+years+shipping+software+on+time;20%2B+products+launched+%C2%B7+95%25+on-time+delivery;Agile+delivery+%7C+Cloud+%7C+API+design" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=0a0a0a&center=true&vCenter=true&width=650&lines=15%2B+years+shipping+software+on+time;20%2B+products+launched+%C2%B7+95%25+on-time+delivery;Agile+delivery+%7C+Cloud+%7C+API+design" alt="typing" />
 </a>
 
 <p>
-  <a href="https://tanzibhossain.com"><img src="https://img.shields.io/badge/Portfolio-tanzibhossain.com-c8ff00?style=for-the-badge&labelColor=0a0a0a" alt="Portfolio" /></a>
+  <a href="https://tanzibhossain.com"><img src="https://img.shields.io/badge/Portfolio-tanzibhossain.com-0a0a0a?style=for-the-badge&labelColor=0a0a0a" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/md-tanzib-hossain-a2978939/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" /></a>
   <a href="mailto:md.tanzib.hossain@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=tanzibhossain&style=for-the-badge&color=c8ff00&label=PROFILE+VIEWS" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=tanzibhossain&style=for-the-badge&color=0a0a0a&label=PROFILE+VIEWS" alt="views" />
 </p>
 
 </div>
