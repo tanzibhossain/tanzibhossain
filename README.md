@@ -9,10 +9,9 @@
 </a>
 
 <p>
-  <a href="https://tanzibhossain.com"><img src="https://img.shields.io/badge/Portfolio-tanzibhossain.com-0a0a0a?style=for-the-badge&labelColor=0a0a0a" alt="Portfolio" /></a>
+  <a href="https://tanzibhossain.com"><img src="https://img.shields.io/badge/Portfolio-tanzibhossain.com-0a0a0a?style=for-the-badge&labelColor=c8ff00" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/md-tanzib-hossain-a2978939/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn" /></a>
   <a href="mailto:md.tanzib.hossain@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=tanzibhossain&style=for-the-badge&color=0a0a0a&label=PROFILE+VIEWS" alt="views" />
 </p>
 
 </div>
