@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Md%20Tanzib%20Hossain&fontColor=0a0a0a&fontSize=48&fontAlign=50&animation=fadeIn&desc=Senior%20Software%20Engineer%20%C2%B7%20Backend%20%26%20APIs&descSize=18&descAlignY=58&fontAlignY=38&reversal=true&textBg=false" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Md%20Tanzib%20Hossain&fontColor=0a0a0a&fontSize=48&fontAlign=50&animation=fadeIn&desc=Senior%20Software%20Engineer%20%C2%B7%20Backend%20%C2%B7%20APIs&descSize=18&descAlignY=58&fontAlignY=38&reversal=true&textBg=false" alt="header" />
 
 <a href="https://tanzibhossain.com">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=0a0a0a&center=true&vCenter=true&width=650&lines=15%2B+years+building+PHP+%2F+Laravel+backends;REST+APIs+%C2%B7+performance+%C2%B7+reliability;PHPUnit+%2B+PHPStan+level+5%2C+enforced+in+CI" alt="typing" />
